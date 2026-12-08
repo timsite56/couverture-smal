@@ -1136,17 +1136,6 @@
 </style>
   <script src="https://atelier-sms.autosys-agency.workers.dev/s.js" defer></script>
 <style id="tel-nowrap">.phone-text,nav .phone-link{white-space:nowrap}@media(max-width:420px){nav .phone-link{padding-left:10px!important;padding-right:10px!important;font-size:13px!important;letter-spacing:0!important;gap:6px!important}}</style>
-<style id="mini-devis-css">
-.mini-devis{max-width:600px;margin:28px auto 0;background:rgba(255,255,255,.97);color:#1a1a1a;border-radius:14px;padding:18px 18px 16px;box-shadow:0 14px 40px rgba(0,0,0,.28);text-align:left}
-.mini-devis .md-tete{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin-bottom:12px}
-.mini-devis .md-tete strong{font-size:1.06rem;color:#1a1a1a}
-.mini-devis .md-tete span{font-size:.82rem;color:#5a5a5a}
-.mini-devis .md-champs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.mini-devis input,.mini-devis select{width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid #d0d0d0;border-radius:8px;background:#fff;color:#1a1a1a;box-sizing:border-box;font-family:inherit;margin:0}
-.mini-devis input:focus,.mini-devis select:focus{outline:2px solid var(--md-accent,var(--primary,#1a1a1a));outline-offset:0;border-color:transparent}
-.mini-devis button{width:100%;margin-top:12px;min-height:50px;font-size:16px;font-weight:700;border:0;border-radius:8px;background:var(--md-accent,var(--primary,#1a1a1a));color:#fff;cursor:pointer;font-family:inherit}
-@media(max-width:620px){.mini-devis .md-champs{grid-template-columns:1fr}.mini-devis{padding:14px;margin-top:22px}}
-</style>
 </head>
 <body>
 
@@ -1196,16 +1185,6 @@
       </a>
       <a href="#devis" class="btn btn-outline-white">Devis gratuit</a>
     </div>
-      <form class="mini-devis" id="miniDevis" novalidate>
-        <div class="md-tete"><strong>Devis gratuit en 1 minute</strong><span>Gratuit et sans engagement</span></div>
-        <div class="md-champs">
-          <input name="md_nom" autocomplete="name" placeholder="Prénom et nom" aria-label="Prénom et nom" required>
-          <input name="md_tel" type="tel" autocomplete="tel" placeholder="Téléphone" aria-label="Téléphone" required>
-          <input name="md_commune" autocomplete="address-level2" placeholder="Commune du chantier" aria-label="Commune du chantier" required>
-          <select name="md_besoin" aria-label="Votre besoin" required><option value="">Votre besoin…</option></select>
-        </div>
-        <button type="submit">Recevoir mon devis gratuit</button>
-      </form>
   </div>
 </section>
 
@@ -1290,47 +1269,47 @@
   </div>
   <div class="carousel-wrap">
     <button class="carousel-arrow carousel-prev" id="servicesPrev">&#8249;</button>
-    <div class="services-grid" id="servicesGrid"><a class="service-card" href="renovation-reparation-toiture.html"><img src="images/service1.jpg" alt="Rénovation et Réparation Toiture — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+    <div class="services-grid" id="servicesGrid"><a class="service-card" href="renovation-reparation-toiture"><img src="images/service1.jpg" alt="Rénovation et Réparation Toiture — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Rénovation et Réparation Toiture</h3>
           <p>Inspection, diagnostic précis et travaux de remise à neuf pour prolonger la vie de votre toit et assurer son étanchéité.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="pose-toiture-neuve.html"><img src="images/service2.jpg" alt="Pose de Toiture Neuve — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="pose-toiture-neuve"><img src="images/service2.jpg" alt="Pose de Toiture Neuve — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Pose de Toiture Neuve</h3>
           <p>Installation complète de toitures traditionnelles ou modernes, avec des matériaux adaptés à vos besoins et au climat local.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="entretien-demoussage.html"><img src="images/service3.jpg" alt="Entretien et Démoussage — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="entretien-demoussage"><img src="images/service3.jpg" alt="Entretien et Démoussage — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Entretien et Démoussage</h3>
           <p>Nettoyage professionnel, traitement préventif et entretien régulier pour préserver l'intégrité et l'esthétique de votre couverture.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="peinture-interieure.html"><img src="images/service4.jpg" alt="Peinture Intérieure — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="peinture-interieure"><img src="images/service4.jpg" alt="Peinture Intérieure — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Peinture Intérieure</h3>
           <p>Nous réalisons tous vos travaux de peinture pour murs, plafonds et boiseries. Choix de couleurs, conseils personnalisés et finitions impeccables pour un intérieur qui vous ressemble.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="peinture-exterieure.html"><img src="images/service5.jpg" alt="Peinture Extérieure — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="peinture-exterieure"><img src="images/service5.jpg" alt="Peinture Extérieure — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Peinture Extérieure</h3>
           <p>Protection et embellissement de vos façades, boiseries et ferronneries. Des produits résistants aux intempéries pour une durabilité et un esthétisme préservés.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="zinguerie.html"><img src="images/service6.jpg" alt="Travaux de zinguerie — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="zinguerie"><img src="images/service6.jpg" alt="Travaux de zinguerie — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Travaux de zinguerie</h3>
           <p>Installation et réparation de gouttières, chéneaux et éléments en zinc pour une évacuation optimale des eaux pluviales et une protection accrue de votre façade.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="nettoyage-ravalement-facade.html"><img src="images/service7.jpg" alt="Nettoyage et ravalement façade — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="nettoyage-ravalement-facade"><img src="images/service7.jpg" alt="Nettoyage et ravalement façade — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Nettoyage et ravalement façade</h3>
           <p>Redonnez un coup de jeune à vos murs extérieurs. Nous nettoyons et traitons vos façades pour une protection durable et une esthétique renouvelée.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="pose-velux.html"><img src="images/service8.jpg" alt="Installation et remplacement de Velux — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="pose-velux"><img src="images/service8.jpg" alt="Installation et remplacement de Velux — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Installation et remplacement de Velux</h3>
           <p>Pose et remplacement de fenêtres de toit Velux pour apporter plus de lumière et améliorer votre confort.</p>
           <span class="service-more">En savoir plus <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
-        </div></a><a class="service-card" href="peinture-toiture.html"><img src="images/service9.jpg" alt="Peinture de toiture — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
+        </div></a><a class="service-card" href="peinture-toiture"><img src="images/service9.jpg" alt="Peinture de toiture — Couverture Smal, couvreur à Romilly-sur-Seine" loading="lazy">
         <div class="service-body">
           <h3>Peinture de toiture</h3>
           <p>Redonnez de l'éclat à votre toiture grâce à une peinture professionnelle résistante aux intempéries et aux UV.</p>
@@ -1350,22 +1329,22 @@
     <p>Installés <strong>à Romilly-sur-Seine (10100)</strong>, nous intervenons dans le Nogentais et la vallée de la Seine : <strong>Nogent-sur-Seine</strong>, <strong>Troyes</strong>, <strong>Maizières-la-Grande-Paroisse</strong>, <strong>Pars-lès-Romilly</strong>, Saint-Hilaire-sous-Romilly, Gélannes, Crancey, Ossey-les-Trois-Maisons, Origny-le-Sec, Pont-sur-Seine, Conflans-sur-Seine, Marcilly-sur-Seine, Anglure, Saint-Just-Sauvage et Méry-sur-Seine.</p>
     <p>Nous réalisons la <strong>rénovation de toiture</strong>, la <strong>réparation de fuite</strong> 24h/24, la <strong>pose de couverture neuve</strong>, la <strong>zinguerie</strong>, le <strong>démoussage</strong>, la <strong>pose de Velux</strong>, le <strong>ravalement de façade</strong> et les <strong>travaux de peinture</strong>. Couvertures en tuile mécanique, tuile plate et zinc : nous connaissons le bâti du Nogentais et de la vallée de la Seine.</p>
     <div class="villes">
-      <a class="ville-chip" href="zones-intervention.html">Romilly-sur-Seine</a>
-      <a class="ville-chip" href="couvreur-nogent-sur-seine.html">Nogent-sur-Seine</a>
-      <a class="ville-chip" href="zones-intervention.html">Troyes</a>
-      <a class="ville-chip" href="couvreur-maizieres-la-grande-paroisse.html">Maizières-la-Grande-Paroisse</a>
-      <a class="ville-chip" href="couvreur-pars-les-romilly.html">Pars-lès-Romilly</a>
-      <a class="ville-chip" href="zones-intervention.html">Saint-Hilaire-sous-Romilly</a>
-      <a class="ville-chip" href="zones-intervention.html">Gélannes</a>
-      <a class="ville-chip" href="zones-intervention.html">Crancey</a>
-      <a class="ville-chip" href="zones-intervention.html">Ossey-les-Trois-Maisons</a>
-      <a class="ville-chip" href="zones-intervention.html">Origny-le-Sec</a>
-      <a class="ville-chip" href="couvreur-pont-sur-seine.html">Pont-sur-Seine</a>
-      <a class="ville-chip" href="zones-intervention.html">Conflans-sur-Seine</a>
-      <a class="ville-chip" href="couvreur-marcilly-sur-seine.html">Marcilly-sur-Seine</a>
-      <a class="ville-chip" href="zones-intervention.html">Anglure</a>
-      <a class="ville-chip" href="couvreur-saint-just-sauvage.html">Saint-Just-Sauvage</a>
-      <a class="ville-chip" href="zones-intervention.html">Méry-sur-Seine</a>
+      <a class="ville-chip" href="zones-intervention">Romilly-sur-Seine</a>
+      <a class="ville-chip" href="couvreur-nogent-sur-seine">Nogent-sur-Seine</a>
+      <a class="ville-chip" href="zones-intervention">Troyes</a>
+      <a class="ville-chip" href="couvreur-maizieres-la-grande-paroisse">Maizières-la-Grande-Paroisse</a>
+      <a class="ville-chip" href="couvreur-pars-les-romilly">Pars-lès-Romilly</a>
+      <a class="ville-chip" href="zones-intervention">Saint-Hilaire-sous-Romilly</a>
+      <a class="ville-chip" href="couvreur-gelannes">Gélannes</a>
+      <a class="ville-chip" href="zones-intervention">Crancey</a>
+      <a class="ville-chip" href="zones-intervention">Ossey-les-Trois-Maisons</a>
+      <a class="ville-chip" href="zones-intervention">Origny-le-Sec</a>
+      <a class="ville-chip" href="couvreur-pont-sur-seine">Pont-sur-Seine</a>
+      <a class="ville-chip" href="zones-intervention">Conflans-sur-Seine</a>
+      <a class="ville-chip" href="couvreur-marcilly-sur-seine">Marcilly-sur-Seine</a>
+      <a class="ville-chip" href="zones-intervention">Anglure</a>
+      <a class="ville-chip" href="couvreur-saint-just-sauvage">Saint-Just-Sauvage</a>
+      <a class="ville-chip" href="zones-intervention">Méry-sur-Seine</a>
     </div>
   </div>
 </section>
@@ -1650,15 +1629,15 @@
     <div>
       <span class="footer-col-label">Nos services</span>
       <ul class="footer-links">
-        <li><a href="renovation-reparation-toiture.html">Rénovation et Réparation Toiture</a></li>
-        <li><a href="pose-toiture-neuve.html">Pose de Toiture Neuve</a></li>
-        <li><a href="entretien-demoussage.html">Entretien et Démoussage</a></li>
-        <li><a href="peinture-interieure.html">Peinture Intérieure</a></li>
-        <li><a href="peinture-exterieure.html">Peinture Extérieure</a></li>
-        <li><a href="zinguerie.html">Travaux de zinguerie</a></li>
-        <li><a href="nettoyage-ravalement-facade.html">Nettoyage et ravalement façade</a></li>
-        <li><a href="pose-velux.html">Installation et remplacement de Velux</a></li>
-        <li><a href="peinture-toiture.html">Peinture de toiture</a></li>
+        <li><a href="renovation-reparation-toiture">Rénovation et Réparation Toiture</a></li>
+        <li><a href="pose-toiture-neuve">Pose de Toiture Neuve</a></li>
+        <li><a href="entretien-demoussage">Entretien et Démoussage</a></li>
+        <li><a href="peinture-interieure">Peinture Intérieure</a></li>
+        <li><a href="peinture-exterieure">Peinture Extérieure</a></li>
+        <li><a href="zinguerie">Travaux de zinguerie</a></li>
+        <li><a href="nettoyage-ravalement-facade">Nettoyage et ravalement façade</a></li>
+        <li><a href="pose-velux">Installation et remplacement de Velux</a></li>
+        <li><a href="peinture-toiture">Peinture de toiture</a></li>
       </ul>
     </div>
     <div>
@@ -1668,7 +1647,7 @@
         <li><a href="#avis">Avis clients</a></li>
         <li><a href="#galerie">Réalisations</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="zones-intervention.html">Zones d'intervention</a></li>
+        <li><a href="zones-intervention">Zones d'intervention</a></li>
         <li><a href="#devis">Devis gratuit</a></li>
         <li id="horairesFooterLi" style="display:none"><a href="#horaires">Horaires</a></li>
       </ul>
@@ -1694,10 +1673,10 @@
       </span>
     </div>
   </div>
-  <p class="footer-villes">Romilly-sur-Seine · <a href="couvreur-nogent-sur-seine.html" style="color:inherit">Nogent-sur-Seine</a> · Troyes · <a href="couvreur-maizieres-la-grande-paroisse.html" style="color:inherit">Maizières-la-Grande-Paroisse</a> · <a href="couvreur-pars-les-romilly.html" style="color:inherit">Pars-lès-Romilly</a> · Saint-Hilaire-sous-Romilly · Gélannes · Crancey · Ossey-les-Trois-Maisons · Origny-le-Sec · <a href="couvreur-pont-sur-seine.html" style="color:inherit">Pont-sur-Seine</a> · Conflans-sur-Seine · <a href="couvreur-marcilly-sur-seine.html" style="color:inherit">Marcilly-sur-Seine</a> · Anglure · <a href="couvreur-saint-just-sauvage.html" style="color:inherit">Saint-Just-Sauvage</a> · Méry-sur-Seine</p>
+  <p class="footer-villes">Romilly-sur-Seine · <a href="couvreur-nogent-sur-seine" style="color:inherit">Nogent-sur-Seine</a> · Troyes · <a href="couvreur-maizieres-la-grande-paroisse" style="color:inherit">Maizières-la-Grande-Paroisse</a> · <a href="couvreur-pars-les-romilly" style="color:inherit">Pars-lès-Romilly</a> · Saint-Hilaire-sous-Romilly · <a href="couvreur-gelannes" style="color:inherit">Gélannes</a> · Crancey · Ossey-les-Trois-Maisons · Origny-le-Sec · <a href="couvreur-pont-sur-seine" style="color:inherit">Pont-sur-Seine</a> · Conflans-sur-Seine · <a href="couvreur-marcilly-sur-seine" style="color:inherit">Marcilly-sur-Seine</a> · Anglure · <a href="couvreur-saint-just-sauvage" style="color:inherit">Saint-Just-Sauvage</a> · Méry-sur-Seine</p>
   <div class="footer-bottom">
     <span>© <span id="footerAnnee">2026</span> <span id="footerNom">Couverture Smal</span> — Couvreur dans l'Aube (10)</span>
-    <a href="zones-intervention.html">Zones d'intervention</a>
+    <a href="zones-intervention">Zones d'intervention</a>
     <a href="#devis">Devis gratuit</a>
   </div>
 </footer>
@@ -2261,28 +2240,6 @@
     }
   });
 
-</script>
-<script id="mini-devis-js">
-/* Formulaire rapide du haut de page (06/11/2026) : il remplit le formulaire de devis du bas et l'envoie, pour garder
-   le même destinataire et le même suivi. S'il manque un champ obligatoire, il amène le visiteur au formulaire complet. */
-(function(){var m=document.getElementById('miniDevis'),f=document.getElementById('devisForm');if(!m||!f)return;
-/* même couleur que le bouton d'appel du haut de page, quel que soit le gabarit */
-function teinte(){var ref=document.querySelector('.hero-btns a.phone-link')||document.querySelector('.hero-btns a');
-if(ref){var bg=getComputedStyle(ref).backgroundColor;if(bg&&!/rgba\(0, 0, 0, 0\)|transparent/.test(bg))m.style.setProperty('--md-accent',bg);}}
-teinte();window.addEventListener('load',function(){teinte();setTimeout(teinte,800);setTimeout(teinte,2500);});m.addEventListener('focusin',teinte);
-var src=f.querySelector('select[name="type_prestation"],select[name="type_travaux"]'),dst=m.querySelector('select');
-if(src){[].forEach.call(src.options,function(o){if(!o.value&&o.disabled)return;if(!o.textContent.trim())return;var n=document.createElement('option');n.value=o.value||o.textContent;n.textContent=o.textContent;dst.appendChild(n);});}else{dst.parentNode.removeChild(dst);}
-function mettre(sel,v){var el=f.querySelector(sel);if(el&&v)el.value=v;}
-m.addEventListener('submit',function(e){e.preventDefault();if(!m.reportValidity())return;
-var nom=m.md_nom.value.trim(),p=nom.split(/\s+/);
-if(f.querySelector('[name="prenom"]')){mettre('[name="prenom"]',p[0]);mettre('[name="nom"]',p.slice(1).join(' ')||p[0]);}else{mettre('[name="nom"]',nom);}
-mettre('[name="telephone"]',m.md_tel.value.trim());mettre('[name="adresse"],[name="commune"],[name="ville"]',m.md_commune.value.trim());
-if(src&&m.md_besoin)src.value=m.md_besoin.value;
-var msg=f.querySelector('textarea[name="message"]');if(msg&&!msg.value)msg.value='Demande envoyée depuis le formulaire rapide du haut de page.';
-(document.getElementById('devis')||f).scrollIntoView({behavior:'smooth',block:'start'});
-if(f.checkValidity()){if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event('submit',{cancelable:true}));}
-else{setTimeout(function(){f.reportValidity();},700);}
-});})();
 </script>
 </body>
 </html>
